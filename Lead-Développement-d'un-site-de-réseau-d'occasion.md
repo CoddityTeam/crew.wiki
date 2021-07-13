@@ -26,11 +26,6 @@ Dans le cadre du lancement du portail client B2C et de la plateforme de réseau 
 - Durée d’un an et demi
 
 ### Dispositif
-**Equipe cliente**
-Composée de 6 développeurs
-
-**Méthodologie**
-Scrum, Planning, Demo, Retro Grooming
-
-**Qualité du code**
-Code review, déploiement en intégration continue, tests unitaires indispensables
+- **Equipe cliente**: Composée de 6 développeurs
+- **Méthodologie**: Scrum, Planning, Demo, Retro Grooming
+- **Qualité du code**: Code review, déploiement en intégration continue, tests unitaires indispensables
